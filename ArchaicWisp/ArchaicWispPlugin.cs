@@ -76,7 +76,7 @@ namespace ArchaicWisp
 
             //parse removeGW
             gwRemoveStages = new string(gwRemoveStages.ToCharArray().Where(c => !System.Char.IsWhiteSpace(c)).ToArray());
-            string[] splitimpRemoveStages = stages.Split(',');
+            string[] splitimpRemoveStages = gwRemoveStages.Split(',');
             foreach (string str in splitimpRemoveStages)
             {
                 string[] current = str.Split('-');  //in case people try to use the Stage List format
